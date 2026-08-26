@@ -9,7 +9,7 @@ const featuredProjects = [
     description:
       'Full-stack NLP system using Sentence-BERT (SBERT) and cosine similarity to rank internships based on student profiles. Deployed via microservice architecture.',
     tech: ['React', 'FastAPI', 'Hugging Face', 'SBERT'],
-    link: '#',
+    link: 'https://github.com/ayushash1/MargadarshakAI',
   },
   {
     number: '02',
@@ -17,7 +17,7 @@ const featuredProjects = [
     description:
       'Highly effective fraud detection model achieving a 99.8% accuracy rate. Showcases robust anomaly detection using ensemble methods and feature engineering.',
     tech: ['Python', 'scikit-learn', 'Pandas', 'ML'],
-    link: '#',
+    link: 'https://www.kaggle.com/code/ayushashtikar/cc-fraud-detection',
   },
   {
     number: '03',
@@ -25,27 +25,6 @@ const featuredProjects = [
     description:
       'AI-driven utility for extracting and compiling highlighted text from PDF documents, featuring a fully responsive UI built with advanced CSS media queries.',
     tech: ['Python', 'CSS3', 'JavaScript', 'AI'],
-    link: '#',
-  },
-];
-
-const moreProjects = [
-  {
-    title: 'Satellite Crop Segmentation Pipeline',
-    description: 'ResUNet model on multi-spectral temporal data achieving ~87% IoU for land-use and crop segmentation across agricultural zones.',
-    tech: ['PyTorch', 'GeoPandas', 'ResUNet'],
-    link: '#',
-  },
-  {
-    title: 'Customer Churn Predictor',
-    description: 'End-to-end classification pipeline predicting telecom customer churn with feature importance analysis and a Streamlit dashboard.',
-    tech: ['Python', 'XGBoost', 'Streamlit'],
-    link: '#',
-  },
-  {
-    title: 'NLP Resume Parser',
-    description: 'Automated resume parsing system using spaCy NER to extract structured data — skills, experience, education — from unstructured PDF resumes.',
-    tech: ['spaCy', 'Python', 'FastAPI'],
     link: '#',
   },
 ];
@@ -85,16 +64,16 @@ const colorMap: Record<string, { ring: string; bg: string; border: string; icon:
 };
 
 const certs = [
-  // Completed
-  { title: 'Oracle Cloud Infrastructure AI Foundations Associate', date: 'November 2025', status: 'completed' },
-  { title: 'Python For Data Science – NPTEL',                      date: 'August 2025',   status: 'completed' },
-  { title: 'IBM Data Science Professional Certificate',             date: 'December 2023', status: 'completed' },
-  { title: 'Machine Learning with Python – IBM / Coursera',         date: 'October 2023',  status: 'completed' },
-  { title: 'Data Analysis with Python – IBM / Coursera',           date: 'September 2023', status: 'completed' },
-  { title: 'Data Visualization with Python – IBM / Coursera',      date: 'August 2023',   status: 'completed' },
-  // In Progress
-  { title: 'Deep Learning Specialization – deeplearning.ai',       date: 'In Progress',   status: 'enrolled'  },
-  { title: 'AWS Cloud Practitioner Essentials',                     date: 'In Progress',   status: 'enrolled'  },
+  // Ongoing courses
+  { title: 'Deep Learning for Computer Vision – IIT Hyderabad / NPTEL', date: 'October 2026', status: 'enrolled' },
+  { title: 'Data Structures and Algorithms Design – IIT Kanpur / NPTEL', date: 'October 2026', status: 'enrolled' },
+  // Completed certifications
+  { title: 'AI Fluency: Framework & Foundations – Anthropic', date: 'May 2026', status: 'completed' },
+  { title: 'Oracle Cloud Infrastructure 2025 Certified AI Foundations Associate', date: 'November 2025', status: 'completed' },
+  { title: 'Python for Data Science – NPTEL', date: 'October 2025', status: 'completed' },
+  { title: 'Machine Learning Specialization – Coursera', date: 'December 2023', status: 'completed' },
+  { title: 'Mathematics for Machine Learning and Data Science Specialization – Coursera', date: 'November 2023', status: 'completed' },
+  { title: 'IBM Data Science Specialization – Coursera', date: 'December 2023', status: 'completed' },
 ];
 
 export default function Portfolio() {
@@ -201,10 +180,11 @@ export default function Portfolio() {
 
             <ul className="space-y-4 text-gray-600 dark:text-gray-300 text-base leading-relaxed">
               {[
-                <>Built an end-to-end deep learning pipeline for satellite-based crop analysis, covering data ingestion, preprocessing, training, and deployment.</>,
-                <>Developed a <strong className="text-gray-900 dark:text-white font-semibold">ResUNet model</strong> on multi-spectral temporal data achieving <strong className="text-gray-900 dark:text-white font-semibold">~87% IoU</strong> for land-use/crop segmentation.</>,
-                <>Created a scalable data processing pipeline for <code className="text-xs bg-gray-100 dark:bg-gray-800 px-1.5 py-0.5 rounded text-blue-600 dark:text-blue-400">.nc</code> and <code className="text-xs bg-gray-100 dark:bg-gray-800 px-1.5 py-0.5 rounded text-blue-600 dark:text-blue-400">.tif</code> satellite datasets, enabling efficient tiling, normalization, and pairing.</>,
-                <>Deployed trained models on a cloud/VPS environment, enabling real-time inference on new satellite imagery.</>,
+                <>Built and deployed end-to-end deep learning pipelines for satellite-based agricultural analysis — data ingestion, training, and cloud/VPS deployment — across multispectral, temporal satellite imagery.</>,
+                <>Developed field-boundary segmentation architectures (<strong className="text-gray-900 dark:text-white font-semibold">ResUNet</strong>, EfficientNet-based, single/dual-head) on AI4Boundaries (Sentinel-2, Europe), and adapted a pretrained geospatial foundation model (Fields of the World, ~88 IoU) via transfer learning for Indian field boundary segmentation.</>,
+                <>Evaluated transfer to smallholder farms in Southeast Asia (AI4SmallFarms, Vietnam/Cambodia), diagnosing resolution as the limiting factor at 10m — now building a higher-resolution pipeline (Agribound/Delineate-Anything) on 1m Esri imagery for India.</>,
+                <>Designed a 3-stage cascaded pipeline for crop disease diagnosis — YOLO-based open-vocabulary leaf gating, fine-tuned DINOv2 crop classification, and EfficientNet-B0 disease classification — achieving <strong className="text-gray-900 dark:text-white font-semibold">98.22% macro F1</strong> (33 crops) and <strong className="text-gray-900 dark:text-white font-semibold">95.49% F1</strong> (205 diseases), extended with symptom/control recommendations for decision support.</>,
+                <>Engineered geospatial data pipelines for large-scale raster processing (tiling, normalization, multi-band pairing via Sentinel-2/GEE) and designed vegetation index features (NDVI) to improve crop prediction accuracy.</>,
               ].map((item, i) => (
                 <li key={i} className="flex items-start gap-3">
                   <span className="text-violet-500 mt-1.5 shrink-0 text-xs">▹</span>
@@ -257,6 +237,8 @@ export default function Portfolio() {
                   </span>
                   <a
                     href={p.link}
+                    target="_blank"
+                    rel="noopener noreferrer"
                     className="p-2 rounded-lg border border-gray-200 dark:border-gray-700 text-gray-400 hover:text-blue-600 dark:hover:text-blue-400 hover:border-blue-400/50 transition-all"
                     aria-label="View project"
                   >
@@ -279,31 +261,6 @@ export default function Portfolio() {
                     >
                       {t}
                     </span>
-                  ))}
-                </div>
-              </div>
-            ))}
-          </div>
-
-          {/* More Projects — compact row */}
-          <div className="mt-6 grid grid-cols-1 md:grid-cols-3 gap-4">
-            {moreProjects.map((p, i) => (
-              <div
-                key={i}
-                className="flex flex-col bg-gray-50 dark:bg-gray-900/60 border border-gray-200 dark:border-gray-800 rounded-xl p-5 hover:border-blue-500/40 transition-all duration-200 group"
-              >
-                <div className="flex justify-between items-start mb-3">
-                  <h3 className="text-sm font-bold text-gray-900 dark:text-white leading-snug flex-1 pr-2">{p.title}</h3>
-                  <a href={p.link} className="text-gray-400 hover:text-blue-500 transition-colors shrink-0" aria-label="View project">
-                    <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
-                      <path d="M7 17L17 7M7 7h10v10" />
-                    </svg>
-                  </a>
-                </div>
-                <p className="text-gray-500 dark:text-gray-400 text-xs leading-relaxed mb-4 flex-grow">{p.description}</p>
-                <div className="flex flex-wrap gap-1.5">
-                  {p.tech.map((t, idx) => (
-                    <span key={idx} className="px-2 py-0.5 text-[10px] font-mono rounded bg-white dark:bg-gray-800 text-blue-500 dark:text-blue-400 border border-gray-200 dark:border-gray-700">{t}</span>
                   ))}
                 </div>
               </div>
